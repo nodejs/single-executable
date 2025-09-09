@@ -10,6 +10,7 @@ packaging Node.js applications as standalone executables.
 | boxednode | MongoDB | https://github.com/mongodb-js/boxednode                         | @addaleax        |
 | nexe      | -       | https://github.com/nexe/nexe                                    | N/A              |
 | node-sea  | -       | https://github.com/arcanis/node-sea                             | @arcanis         |
+| ncc       | Vercel  | https://github.com/vercel/ncc                                   | @styfle          |
 
 Virtual File System Implementations
 -----------------------------------
