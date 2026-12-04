@@ -30,8 +30,10 @@ Miscellaneous Related Tooling
 | Name           | Notes                                      |  
 |----------------|--------------------------------------------|
 | [`qjsc`][qjsc] | Compiles Javascript sources to executables with no external dependency. |
+| [`bun`][bun]   | Compiles compatible node projects to executables with no external dependency.           |
 
 [qjsc]: https://bellard.org/quickjs/quickjs.html#qjsc-compiler
+[bun]: https://bun.com/docs/compiler/executables
 
 Did we miss any or got any details wrong? [Help us out by sending a
 PR!](https://github.com/nodejs/single-executable/edit/main/docs/existing-solutions.md)
